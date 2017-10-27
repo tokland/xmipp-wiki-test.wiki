@@ -1,4 +1,26 @@
 
-<div class="divLeftCol">[[GettingStarted][<h4>Getting started</h4><img class="homeImageIcon" src=/arrow_icon.png   />]]   	   <p> Quick introduction to Xmipp. Good starting point to try out the new version. You will know the first steps to create a project and an overview of the whole workflow</p>   	</div><div class="divMiddleCol">[[Tutorials][<h4>Tutorials</h4> <img class="homeImageIcon" src=/tutorial_icon.png  />]]   	   <p> Follow the more educationally oriented introductory courses. You can complete processing tasks with different datasets and find short video tutorials.</p>   	</div><div class="divRightCol">[[HowToInstall][<h4>How to Install</h4>  <img class="homeImageIcon" src=/install_icon.png   />]]     	   <p>See instructions on how to install Xmipp on your machine, with description of dependencies and a list of tested platforms. </p>   	</div></div><div class="divRow"><div class="divLeftCol">[[WorkShops][<h4>Xmipp 3.0 world tour</h4><img class="homeImageIcon" src=/world.png />]] <p>Check out the next workshop in the [[WorkShops]]</p>   	</div><div class="divMiddleCol">[[ListOfProgramsv3][<h4>List of programs</h4><img class="homeImageIcon" src=/list_icon.png  />]]   	   <p> Complete reference to all programs describing parameters, behaviour and output.</p>   	</div><div class="divRightCol">[[DevelopersStuff][<h4>Developing Xmipp</h4><img class="homeImageIcon" src=/develop_icon.png  />]]     	   <p>Documentation and resources for development. Learn how to use Xmipp from Python and Java.</p>   	</div></div><div class="divRow"><div class="divLeftCol"><p>&nbsp;</p>   	</div><div class="divMiddleCol"><h4>Interactomic data for quaternary structure modelling</h4> 	   <br/>   	   <p>Check out the <a href="http://i2pc.cnb.csic.es/DATINT/">Information Integration in Structural Biology</a> section</p>   	</div><div class="divRightCol"><p>&nbsp;</p>   	</div>  </div></div>
+
+# Documentation
+
+## More
+
+
+
+*  [[ListOfProgramsv31]] Review the list of _Programs_ and their descriptions.
+*  [[DevelopersStuff]] Documentation and resources for programmers.
+*  [[UsefulScripts]] Users-created scripts to perform some task.
+
+
+## Formats, conventions and statistics
+
+
+
+*  [[ImageFormats]] All image formats supported by Xmipp
+*  [[FileFormats]]
+*  [[Conventions]]
+*  [[Http://www.ebi.ac.uk/pdbe/emdb/statistics_softwareUseOfXmippAtTheEMDB]]
+*  [[Http://www.ebi.ac.uk/pdbe/emdb/statistics_mic_softResolutionOfReconstructedVolumesWithXmippAtTheEMDB]]
+
+
 
 

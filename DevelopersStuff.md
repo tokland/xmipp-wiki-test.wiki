@@ -2,7 +2,6 @@
  __Programming on Xmipp__
 
 *  [API Reference](http://xmipp.cnb.csic.es/documentation) Complete references to modules, classes and functions.
-*  [[DevelopingProtocols]].
 *  [[Emx]]: libraries for accesing emx files
 *  [[GuideLines]].
 * Learn how to use the Xmipp core classes:
@@ -12,7 +11,6 @@
   *  [[FourierTransformations]], Filters, etc.
   * Programs.
 *  [[ParallelProgramming]] Use of the classes for parallelization with Threads and MPI.
-*  [[PythonTips]].
 *  [[XmippBindings]].
 *  [[XmippOverview]] This will show you the _big picture_ of the package structure.
 *  [[XmippPythonJava]] Using Xmipp libraries from other programming languages.
@@ -25,12 +23,5 @@
 *  [[EclipSe]] Find out how to setup Eclipse IDE for Xmipp development
 *  [[Git]] Review most used __git__ commands. You can also take a look at our [repository statistics](http://xmipp.cnb.csic.es/Downloads/GitStats/activity).
 *  [[DebuggingProfiling]] using [[DebuggingProfiling#Using_Valgrind_for_memory_check]], [[DebuggingProfiling#Profiling_with_GProf]], [[DebuggingProfiling#Profiling_with_Oprofiler]], [[DebuggingProfiling#Profiling_with_Zoom]] and [[DebuggingProfiling#Profiling_in_Python]]
-* Documenting with [[UsingDoxygen]] and [[Http://twiki.org/cgi-bin/view/TWiki04/TextFormattingRulesTWiki]]
-*  [[InstallationInternals]]
-*  [[BuildingWithSCons]]
-*  [[HowToCompileXmippIndependentPrograms]]
-*  [[TestingVM]]
-*  [[DevelVM]]
-*  [Xmipp Project Management on REDMINE](http://biocomp.cnb.csic.es/redmine)
 
 
